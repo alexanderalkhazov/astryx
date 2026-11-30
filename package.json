@@ -20,7 +20,7 @@
     "format:check": "prettier --check 'apps/mobile/**/*.{ts,tsx,js,mjs}' 'packages/**/*.{ts,tsx}' 'tests/load/*.{js,mjs}'"
   },
   "devDependencies": {
-    "prettier": "3.9.10",
+    "prettier": "3.10.1",
     "turbo": "2.11.10",
     "typescript": "~6.0.3"
   }
